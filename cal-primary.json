@@ -1,14 +1,12 @@
 {
  "events": [
   {
-   "summary": "Sarah engagement party",
+   "summary": "Francis - U12 Boys Hockey Fixture (Time TBC)",
    "start": {
-    "dateTime": "2026-11-28T18:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-11-29"
    },
    "end": {
-    "dateTime": "2026-11-28T19:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-11-30"
    },
    "status": "confirmed",
    "eventType": "DEFAULT"
