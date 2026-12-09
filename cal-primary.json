@@ -1,3 +1,18 @@
 {
- "events": []
+ "events": [
+  {
+   "summary": "Francis - Hockey Academy Night (U10/U12)",
+   "start": {
+    "dateTime": "2026-12-09T18:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-09T19:45:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
+   "eventType": "DEFAULT"
+  }
+ ]
 }
