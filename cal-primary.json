@@ -1,17 +1,14 @@
 {
  "events": [
   {
-   "summary": "Francis - Hockey Academy Night (U10/U12)",
+   "summary": "Francis: Christmas Jumper Day",
    "start": {
-    "dateTime": "2026-12-09T18:15:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-10"
    },
    "end": {
-    "dateTime": "2026-12-09T19:45:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-11"
    },
    "status": "confirmed",
-   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
