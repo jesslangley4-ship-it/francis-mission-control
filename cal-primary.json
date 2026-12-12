@@ -1,43 +1,31 @@
 {
  "events": [
   {
-   "summary": "Jess in office",
+   "summary": "Francis - Hockey U10/U12 Open Session",
    "start": {
-    "date": "2026-12-11"
+    "dateTime": "2026-12-12T09:15:00Z",
+    "timeZone": "Europe/London"
    },
    "end": {
-    "date": "2026-12-12"
+    "dateTime": "2026-12-12T10:15:00Z",
+    "timeZone": "Europe/London"
    },
    "status": "confirmed",
-   "colorId": "11",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Gymnastics",
+   "summary": "Francis: Lindum Hockey vs Doncaster (2) (Home)",
    "start": {
-    "dateTime": "2026-12-11T09:30:00Z",
+    "dateTime": "2026-12-12T12:00:00Z",
     "timeZone": "Europe/London"
    },
    "end": {
-    "dateTime": "2026-12-11T10:30:00Z",
+    "dateTime": "2026-12-12T13:00:00Z",
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
-   "location": "Allegro Gymnastics Academy",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Swimming",
-   "start": {
-    "dateTime": "2026-12-11T13:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-11T14:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Emmerson Pool Hire",
+   "location": "Lindum Sports Association, LN2 4PE",
    "eventType": "DEFAULT"
   }
  ]
