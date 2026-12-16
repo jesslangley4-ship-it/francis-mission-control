@@ -1,44 +1,28 @@
 {
  "events": [
   {
-   "summary": "Nursery Christmas Dinner (12pm) – nursery closes 5:30pm today",
+   "summary": "Nursery Christmas Party",
    "start": {
-    "dateTime": "2026-12-15T12:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-16"
    },
    "end": {
-    "dateTime": "2026-12-15T13:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-17"
    },
    "status": "confirmed",
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Pre-school Christmas Nativity – St Andrews Church (Mathilda, 2027 leaver)",
+   "summary": "Francis - Hockey Academy Night (U10/U12)",
    "start": {
-    "dateTime": "2026-12-15T18:00:00Z",
+    "dateTime": "2026-12-16T18:15:00Z",
     "timeZone": "Europe/London"
    },
    "end": {
-    "dateTime": "2026-12-15T18:30:00Z",
+    "dateTime": "2026-12-16T19:45:00Z",
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
-   "colorId": "4",
-   "location": "St Andrews Church",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis: QEHS Evening Christmas Concert",
-   "start": {
-    "dateTime": "2026-12-15T18:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-15T20:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
