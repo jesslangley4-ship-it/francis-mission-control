@@ -1,28 +1,17 @@
 {
  "events": [
   {
-   "summary": "Nursery Christmas Party",
+   "summary": "Francis: Guitar lesson (rescheduled - tutor running late)",
    "start": {
-    "date": "2026-12-16"
-   },
-   "end": {
-    "date": "2026-12-17"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hockey Academy Night (U10/U12)",
-   "start": {
-    "dateTime": "2026-12-16T18:15:00Z",
+    "dateTime": "2026-12-17T13:35:00Z",
     "timeZone": "Europe/London"
    },
    "end": {
-    "dateTime": "2026-12-16T19:45:00Z",
+    "dateTime": "2026-12-17T14:05:00Z",
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
-   "location": "The Lindum",
+   "location": "QEHS, Gainsborough",
    "eventType": "DEFAULT"
   }
  ]
