@@ -1,17 +1,6 @@
 {
  "events": [
   {
-   "summary": "Stockeld Park with Cravens",
-   "start": {
-    "date": "2026-12-19"
-   },
-   "end": {
-    "date": "2026-12-20"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "QEHS: Christmas holidays (school closed)",
    "start": {
     "date": "2026-12-19"
@@ -23,17 +12,31 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Francis - Hockey U10/U12 Open Session",
+   "summary": "LINCOLN: Disney's Hexed free cinema screening: 20th December 0930hrs",
    "start": {
-    "dateTime": "2026-12-19T09:15:00Z",
+    "dateTime": "2026-12-20T09:30:00Z",
     "timeZone": "Europe/London"
    },
    "end": {
-    "dateTime": "2026-12-19T10:15:00Z",
+    "dateTime": "2026-12-20T10:30:00Z",
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
-   "location": "The Lindum",
+   "location": "Brayford Wharf NorthLincolnLN1 1YS, Lincoln, England LN1 1YS",
+   "eventType": "FROM_GMAIL"
+  },
+  {
+   "summary": "Mathilda: Allegro Gymnastics Christmas Party",
+   "start": {
+    "dateTime": "2026-12-20T14:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-20T15:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Allegro Gymnastics Academy",
    "eventType": "DEFAULT"
   }
  ]
