@@ -151,51 +151,6 @@
    "description": "Barclays WSL | Join in @ArsenalFCW"
   },
   {
-   "summary": "Arsenal vs Newcastle United (H)",
-   "start": {
-    "dateTime": "2027-01-23T17:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2027-01-23T19:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Etihad Stadium, Manchester",
-   "eventType": "DEFAULT",
-   "description": "Premier League | Matchweek 22 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSNEW"
-  },
-  {
-   "summary": "Arsenal vs Sabah (H)",
-   "start": {
-    "dateTime": "2027-01-27T20:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2027-01-27T22:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Emirates Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "UEFA Champions League | Matchweek 8 | TV: Check local guides. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARS"
-  },
-  {
-   "summary": "Arsenal Women vs Manchester City Women (H)",
-   "start": {
-    "dateTime": "2027-01-30T12:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2027-01-30T14:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Emirates Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "Barclays WSL | Join in @ArsenalFCW"
-  },
-  {
    "summary": "Manchester City vs Arsenal (A)",
    "start": {
     "dateTime": "2027-01-31T16:30:00Z",
@@ -209,6 +164,21 @@
    "location": "Etihad Stadium, Manchester",
    "eventType": "DEFAULT",
    "description": "Premier League | Matchweek 23 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #MCIARS"
+  },
+  {
+   "summary": "Paris SG Women vs Arsenal Women (A) | UEFA Women's Champions League",
+   "start": {
+    "dateTime": "2027-02-04T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-02-04T22:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Parc des Princes, Paris",
+   "eventType": "DEFAULT",
+   "description": "UEFA Women's Champions League | Join in @ArsenalFCW"
   }
  ]
 }
