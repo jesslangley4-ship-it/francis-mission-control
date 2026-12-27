@@ -10,20 +10,6 @@
    },
    "status": "confirmed",
    "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hockey U10/U12 Open Session",
-   "start": {
-    "dateTime": "2026-12-26T09:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-26T10:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
-   "eventType": "DEFAULT"
   }
  ]
 }
