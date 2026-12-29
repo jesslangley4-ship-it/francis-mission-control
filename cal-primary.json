@@ -12,14 +12,12 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Water the plants",
+   "summary": "J & L and kids coming over",
    "start": {
-    "dateTime": "2026-12-28T08:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-29"
    },
    "end": {
-    "dateTime": "2026-12-28T08:00:00Z",
-    "timeZone": "Europe/London"
+    "date": "2026-12-30"
    },
    "status": "confirmed",
    "eventType": "DEFAULT"
